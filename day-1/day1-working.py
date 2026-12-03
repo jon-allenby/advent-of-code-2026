@@ -43,3 +43,18 @@ i = 1
 for key, value in topthree:
     i = i * int(key)
 print(i)
+
+#p2
+from collections import Counter
+
+f = open('C:/Users/jonat/Documents/GitHub/advent-of-code-2026/day-1/day1-input.txt', 'r')
+values = f.read().splitlines()
+count = Counter(values)
+counts = count.most_common()
+i = 1
+j = -3
+while j < 0:
+    i = i * int(counts[j][0])
+    print(int(counts[j][0]), i, j)
+    j = j + 1
+print(i)
